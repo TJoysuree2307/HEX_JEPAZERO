@@ -1,0 +1,2153 @@
+{
+  "board_size": 11,
+  "unique_moves": 61,
+  "sims_per_move": 6000,
+  "extra_reply_sims": 4000,
+  "c_puct": 1.5,
+  "fpu_reduction": 0.25,
+  "checkpoint": "games_100000",
+  "compiled_at": 1796366181.086195,
+  "compile_elapsed_sec": 17.45,
+  "total_nn_evals": 398207,
+  "evals_per_sec": 22814.1,
+  "moves": {
+    "0": {
+      "label": "a1",
+      "coord": [
+        0,
+        0
+      ],
+      "value_p0": -0.574451,
+      "should_swap": false,
+      "visits": 6001,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "120": {
+      "label": "k11",
+      "coord": [
+        10,
+        10
+      ],
+      "value_p0": -0.574451,
+      "should_swap": false,
+      "visits": 6001,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "a1"
+    },
+    "1": {
+      "label": "b1",
+      "coord": [
+        0,
+        1
+      ],
+      "value_p0": -0.509776,
+      "should_swap": false,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "119": {
+      "label": "j11",
+      "coord": [
+        10,
+        9
+      ],
+      "value_p0": -0.509776,
+      "should_swap": false,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "b1"
+    },
+    "2": {
+      "label": "c1",
+      "coord": [
+        0,
+        2
+      ],
+      "value_p0": -0.531524,
+      "should_swap": false,
+      "visits": 6001,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "118": {
+      "label": "i11",
+      "coord": [
+        10,
+        8
+      ],
+      "value_p0": -0.531524,
+      "should_swap": false,
+      "visits": 6001,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "c1"
+    },
+    "3": {
+      "label": "d1",
+      "coord": [
+        0,
+        3
+      ],
+      "value_p0": -0.632387,
+      "should_swap": false,
+      "visits": 6006,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "117": {
+      "label": "h11",
+      "coord": [
+        10,
+        7
+      ],
+      "value_p0": -0.632387,
+      "should_swap": false,
+      "visits": 6006,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "d1"
+    },
+    "4": {
+      "label": "e1",
+      "coord": [
+        0,
+        4
+      ],
+      "value_p0": -0.658598,
+      "should_swap": false,
+      "visits": 6005,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "116": {
+      "label": "g11",
+      "coord": [
+        10,
+        6
+      ],
+      "value_p0": -0.658598,
+      "should_swap": false,
+      "visits": 6005,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "e1"
+    },
+    "5": {
+      "label": "f1",
+      "coord": [
+        0,
+        5
+      ],
+      "value_p0": -0.668441,
+      "should_swap": false,
+      "visits": 6004,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "115": {
+      "label": "f11",
+      "coord": [
+        10,
+        5
+      ],
+      "value_p0": -0.668441,
+      "should_swap": false,
+      "visits": 6004,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "f1"
+    },
+    "6": {
+      "label": "g1",
+      "coord": [
+        0,
+        6
+      ],
+      "value_p0": -0.684759,
+      "should_swap": false,
+      "visits": 6005,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "114": {
+      "label": "e11",
+      "coord": [
+        10,
+        4
+      ],
+      "value_p0": -0.684759,
+      "should_swap": false,
+      "visits": 6005,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "g1"
+    },
+    "7": {
+      "label": "h1",
+      "coord": [
+        0,
+        7
+      ],
+      "value_p0": -0.685097,
+      "should_swap": false,
+      "visits": 6006,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "113": {
+      "label": "d11",
+      "coord": [
+        10,
+        3
+      ],
+      "value_p0": -0.685097,
+      "should_swap": false,
+      "visits": 6006,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "h1"
+    },
+    "8": {
+      "label": "i1",
+      "coord": [
+        0,
+        8
+      ],
+      "value_p0": -0.641043,
+      "should_swap": false,
+      "visits": 6006,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "112": {
+      "label": "c11",
+      "coord": [
+        10,
+        2
+      ],
+      "value_p0": -0.641043,
+      "should_swap": false,
+      "visits": 6006,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "i1"
+    },
+    "9": {
+      "label": "j1",
+      "coord": [
+        0,
+        9
+      ],
+      "value_p0": -0.594548,
+      "should_swap": false,
+      "visits": 6001,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "111": {
+      "label": "b11",
+      "coord": [
+        10,
+        1
+      ],
+      "value_p0": -0.594548,
+      "should_swap": false,
+      "visits": 6001,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "j1"
+    },
+    "10": {
+      "label": "k1",
+      "coord": [
+        0,
+        10
+      ],
+      "value_p0": 0.248168,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        4,
+        7
+      ],
+      "ply2_reply_label": "h5",
+      "is_canonical_rep": true
+    },
+    "110": {
+      "label": "a11",
+      "coord": [
+        10,
+        0
+      ],
+      "value_p0": 0.248168,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        6,
+        3
+      ],
+      "ply2_reply_label": "d7",
+      "is_canonical_rep": false,
+      "mirror_of": "k1"
+    },
+    "11": {
+      "label": "a2",
+      "coord": [
+        1,
+        0
+      ],
+      "value_p0": -0.069156,
+      "should_swap": false,
+      "visits": 10007,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "109": {
+      "label": "k10",
+      "coord": [
+        9,
+        10
+      ],
+      "value_p0": -0.069156,
+      "should_swap": false,
+      "visits": 10007,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "a2"
+    },
+    "12": {
+      "label": "b2",
+      "coord": [
+        1,
+        1
+      ],
+      "value_p0": 0.035053,
+      "should_swap": true,
+      "visits": 10000,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "108": {
+      "label": "j10",
+      "coord": [
+        9,
+        9
+      ],
+      "value_p0": 0.035053,
+      "should_swap": true,
+      "visits": 10000,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "b2"
+    },
+    "13": {
+      "label": "c2",
+      "coord": [
+        1,
+        2
+      ],
+      "value_p0": 0.090892,
+      "should_swap": true,
+      "visits": 10005,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "107": {
+      "label": "i10",
+      "coord": [
+        9,
+        8
+      ],
+      "value_p0": 0.090892,
+      "should_swap": true,
+      "visits": 10005,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "c2"
+    },
+    "14": {
+      "label": "d2",
+      "coord": [
+        1,
+        3
+      ],
+      "value_p0": 0.007446,
+      "should_swap": true,
+      "visits": 10002,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "106": {
+      "label": "h10",
+      "coord": [
+        9,
+        7
+      ],
+      "value_p0": 0.007446,
+      "should_swap": true,
+      "visits": 10002,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "d2"
+    },
+    "15": {
+      "label": "e2",
+      "coord": [
+        1,
+        4
+      ],
+      "value_p0": -0.413152,
+      "should_swap": false,
+      "visits": 6007,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "105": {
+      "label": "g10",
+      "coord": [
+        9,
+        6
+      ],
+      "value_p0": -0.413152,
+      "should_swap": false,
+      "visits": 6007,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "e2"
+    },
+    "16": {
+      "label": "f2",
+      "coord": [
+        1,
+        5
+      ],
+      "value_p0": -0.375093,
+      "should_swap": false,
+      "visits": 6002,
+      "ply2_reply": [
+        6,
+        4
+      ],
+      "ply2_reply_label": "e7",
+      "is_canonical_rep": true
+    },
+    "104": {
+      "label": "f10",
+      "coord": [
+        9,
+        5
+      ],
+      "value_p0": -0.375093,
+      "should_swap": false,
+      "visits": 6002,
+      "ply2_reply": [
+        4,
+        6
+      ],
+      "ply2_reply_label": "g5",
+      "is_canonical_rep": false,
+      "mirror_of": "f2"
+    },
+    "17": {
+      "label": "g2",
+      "coord": [
+        1,
+        6
+      ],
+      "value_p0": -0.457657,
+      "should_swap": false,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "103": {
+      "label": "e10",
+      "coord": [
+        9,
+        4
+      ],
+      "value_p0": -0.457657,
+      "should_swap": false,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "g2"
+    },
+    "18": {
+      "label": "h2",
+      "coord": [
+        1,
+        7
+      ],
+      "value_p0": -0.349905,
+      "should_swap": false,
+      "visits": 6005,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "102": {
+      "label": "d10",
+      "coord": [
+        9,
+        3
+      ],
+      "value_p0": -0.349905,
+      "should_swap": false,
+      "visits": 6005,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "h2"
+    },
+    "19": {
+      "label": "i2",
+      "coord": [
+        1,
+        8
+      ],
+      "value_p0": -0.150681,
+      "should_swap": false,
+      "visits": 10004,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "101": {
+      "label": "c10",
+      "coord": [
+        9,
+        2
+      ],
+      "value_p0": -0.150681,
+      "should_swap": false,
+      "visits": 10004,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "i2"
+    },
+    "20": {
+      "label": "j2",
+      "coord": [
+        1,
+        9
+      ],
+      "value_p0": 0.514433,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "100": {
+      "label": "b10",
+      "coord": [
+        9,
+        1
+      ],
+      "value_p0": 0.514433,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "j2"
+    },
+    "21": {
+      "label": "k2",
+      "coord": [
+        1,
+        10
+      ],
+      "value_p0": 0.307061,
+      "should_swap": true,
+      "visits": 6006,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": true
+    },
+    "99": {
+      "label": "a10",
+      "coord": [
+        9,
+        0
+      ],
+      "value_p0": 0.307061,
+      "should_swap": true,
+      "visits": 6006,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": false,
+      "mirror_of": "k2"
+    },
+    "22": {
+      "label": "a3",
+      "coord": [
+        2,
+        0
+      ],
+      "value_p0": -0.149775,
+      "should_swap": false,
+      "visits": 6001,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "98": {
+      "label": "k9",
+      "coord": [
+        8,
+        10
+      ],
+      "value_p0": -0.149775,
+      "should_swap": false,
+      "visits": 6001,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "a3"
+    },
+    "23": {
+      "label": "b3",
+      "coord": [
+        2,
+        1
+      ],
+      "value_p0": 0.449376,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "97": {
+      "label": "j9",
+      "coord": [
+        8,
+        9
+      ],
+      "value_p0": 0.449376,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "b3"
+    },
+    "24": {
+      "label": "c3",
+      "coord": [
+        2,
+        2
+      ],
+      "value_p0": 0.557986,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": true
+    },
+    "96": {
+      "label": "i9",
+      "coord": [
+        8,
+        8
+      ],
+      "value_p0": 0.557986,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": false,
+      "mirror_of": "c3"
+    },
+    "25": {
+      "label": "d3",
+      "coord": [
+        2,
+        3
+      ],
+      "value_p0": 0.364018,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "95": {
+      "label": "h9",
+      "coord": [
+        8,
+        7
+      ],
+      "value_p0": 0.364018,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "d3"
+    },
+    "26": {
+      "label": "e3",
+      "coord": [
+        2,
+        4
+      ],
+      "value_p0": 0.264179,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "94": {
+      "label": "g9",
+      "coord": [
+        8,
+        6
+      ],
+      "value_p0": 0.264179,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "e3"
+    },
+    "27": {
+      "label": "f3",
+      "coord": [
+        2,
+        5
+      ],
+      "value_p0": 0.19377,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "93": {
+      "label": "f9",
+      "coord": [
+        8,
+        5
+      ],
+      "value_p0": 0.19377,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "f3"
+    },
+    "28": {
+      "label": "g3",
+      "coord": [
+        2,
+        6
+      ],
+      "value_p0": 0.279252,
+      "should_swap": true,
+      "visits": 6000,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "92": {
+      "label": "e9",
+      "coord": [
+        8,
+        4
+      ],
+      "value_p0": 0.279252,
+      "should_swap": true,
+      "visits": 6000,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "g3"
+    },
+    "29": {
+      "label": "h3",
+      "coord": [
+        2,
+        7
+      ],
+      "value_p0": 0.254085,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "91": {
+      "label": "d9",
+      "coord": [
+        8,
+        3
+      ],
+      "value_p0": 0.254085,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "h3"
+    },
+    "30": {
+      "label": "i3",
+      "coord": [
+        2,
+        8
+      ],
+      "value_p0": 0.641986,
+      "should_swap": true,
+      "visits": 6007,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "90": {
+      "label": "c9",
+      "coord": [
+        8,
+        2
+      ],
+      "value_p0": 0.641986,
+      "should_swap": true,
+      "visits": 6007,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "i3"
+    },
+    "31": {
+      "label": "j3",
+      "coord": [
+        2,
+        9
+      ],
+      "value_p0": 0.36173,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        1,
+        9
+      ],
+      "ply2_reply_label": "j2",
+      "is_canonical_rep": true
+    },
+    "89": {
+      "label": "b9",
+      "coord": [
+        8,
+        1
+      ],
+      "value_p0": 0.36173,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        9,
+        1
+      ],
+      "ply2_reply_label": "b10",
+      "is_canonical_rep": false,
+      "mirror_of": "j3"
+    },
+    "32": {
+      "label": "k3",
+      "coord": [
+        2,
+        10
+      ],
+      "value_p0": 0.079818,
+      "should_swap": true,
+      "visits": 10001,
+      "ply2_reply": [
+        1,
+        9
+      ],
+      "ply2_reply_label": "j2",
+      "is_canonical_rep": true
+    },
+    "88": {
+      "label": "a9",
+      "coord": [
+        8,
+        0
+      ],
+      "value_p0": 0.079818,
+      "should_swap": true,
+      "visits": 10001,
+      "ply2_reply": [
+        9,
+        1
+      ],
+      "ply2_reply_label": "b10",
+      "is_canonical_rep": false,
+      "mirror_of": "k3"
+    },
+    "33": {
+      "label": "a4",
+      "coord": [
+        3,
+        0
+      ],
+      "value_p0": 0.139171,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "87": {
+      "label": "k8",
+      "coord": [
+        7,
+        10
+      ],
+      "value_p0": 0.139171,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "a4"
+    },
+    "34": {
+      "label": "b4",
+      "coord": [
+        3,
+        1
+      ],
+      "value_p0": 0.2961,
+      "should_swap": true,
+      "visits": 6001,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "86": {
+      "label": "j8",
+      "coord": [
+        7,
+        9
+      ],
+      "value_p0": 0.2961,
+      "should_swap": true,
+      "visits": 6001,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "b4"
+    },
+    "35": {
+      "label": "c4",
+      "coord": [
+        3,
+        2
+      ],
+      "value_p0": 0.689515,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        2,
+        2
+      ],
+      "ply2_reply_label": "c3",
+      "is_canonical_rep": true
+    },
+    "85": {
+      "label": "i8",
+      "coord": [
+        7,
+        8
+      ],
+      "value_p0": 0.689515,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        8,
+        8
+      ],
+      "ply2_reply_label": "i9",
+      "is_canonical_rep": false,
+      "mirror_of": "c4"
+    },
+    "36": {
+      "label": "d4",
+      "coord": [
+        3,
+        3
+      ],
+      "value_p0": 0.594048,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        4,
+        3
+      ],
+      "ply2_reply_label": "d5",
+      "is_canonical_rep": true
+    },
+    "84": {
+      "label": "h8",
+      "coord": [
+        7,
+        7
+      ],
+      "value_p0": 0.594048,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        6,
+        7
+      ],
+      "ply2_reply_label": "h7",
+      "is_canonical_rep": false,
+      "mirror_of": "d4"
+    },
+    "37": {
+      "label": "e4",
+      "coord": [
+        3,
+        4
+      ],
+      "value_p0": 0.665733,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "83": {
+      "label": "g8",
+      "coord": [
+        7,
+        6
+      ],
+      "value_p0": 0.665733,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "e4"
+    },
+    "38": {
+      "label": "f4",
+      "coord": [
+        3,
+        5
+      ],
+      "value_p0": 0.700398,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "82": {
+      "label": "f8",
+      "coord": [
+        7,
+        5
+      ],
+      "value_p0": 0.700398,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "f4"
+    },
+    "39": {
+      "label": "g4",
+      "coord": [
+        3,
+        6
+      ],
+      "value_p0": 0.555889,
+      "should_swap": true,
+      "visits": 6000,
+      "ply2_reply": [
+        4,
+        6
+      ],
+      "ply2_reply_label": "g5",
+      "is_canonical_rep": true
+    },
+    "81": {
+      "label": "e8",
+      "coord": [
+        7,
+        4
+      ],
+      "value_p0": 0.555889,
+      "should_swap": true,
+      "visits": 6000,
+      "ply2_reply": [
+        6,
+        4
+      ],
+      "ply2_reply_label": "e7",
+      "is_canonical_rep": false,
+      "mirror_of": "g4"
+    },
+    "40": {
+      "label": "h4",
+      "coord": [
+        3,
+        7
+      ],
+      "value_p0": 0.797877,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "80": {
+      "label": "d8",
+      "coord": [
+        7,
+        3
+      ],
+      "value_p0": 0.797877,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "h4"
+    },
+    "41": {
+      "label": "i4",
+      "coord": [
+        3,
+        8
+      ],
+      "value_p0": 0.651139,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "79": {
+      "label": "c8",
+      "coord": [
+        7,
+        2
+      ],
+      "value_p0": 0.651139,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "i4"
+    },
+    "42": {
+      "label": "j4",
+      "coord": [
+        3,
+        9
+      ],
+      "value_p0": 0.632643,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        1,
+        9
+      ],
+      "ply2_reply_label": "j2",
+      "is_canonical_rep": true
+    },
+    "78": {
+      "label": "b8",
+      "coord": [
+        7,
+        1
+      ],
+      "value_p0": 0.632643,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        9,
+        1
+      ],
+      "ply2_reply_label": "b10",
+      "is_canonical_rep": false,
+      "mirror_of": "j4"
+    },
+    "43": {
+      "label": "k4",
+      "coord": [
+        3,
+        10
+      ],
+      "value_p0": 0.135014,
+      "should_swap": true,
+      "visits": 6007,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": true
+    },
+    "77": {
+      "label": "a8",
+      "coord": [
+        7,
+        0
+      ],
+      "value_p0": 0.135014,
+      "should_swap": true,
+      "visits": 6007,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": false,
+      "mirror_of": "k4"
+    },
+    "44": {
+      "label": "a5",
+      "coord": [
+        4,
+        0
+      ],
+      "value_p0": 0.234765,
+      "should_swap": true,
+      "visits": 6007,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "76": {
+      "label": "k7",
+      "coord": [
+        6,
+        10
+      ],
+      "value_p0": 0.234765,
+      "should_swap": true,
+      "visits": 6007,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "a5"
+    },
+    "45": {
+      "label": "b5",
+      "coord": [
+        4,
+        1
+      ],
+      "value_p0": 0.44958,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "75": {
+      "label": "j7",
+      "coord": [
+        6,
+        9
+      ],
+      "value_p0": 0.44958,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "b5"
+    },
+    "46": {
+      "label": "c5",
+      "coord": [
+        4,
+        2
+      ],
+      "value_p0": 0.537821,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "74": {
+      "label": "i7",
+      "coord": [
+        6,
+        8
+      ],
+      "value_p0": 0.537821,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "c5"
+    },
+    "47": {
+      "label": "d5",
+      "coord": [
+        4,
+        3
+      ],
+      "value_p0": 0.795192,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "73": {
+      "label": "h7",
+      "coord": [
+        6,
+        7
+      ],
+      "value_p0": 0.795192,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "d5"
+    },
+    "48": {
+      "label": "e5",
+      "coord": [
+        4,
+        4
+      ],
+      "value_p0": 0.728697,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "72": {
+      "label": "g7",
+      "coord": [
+        6,
+        6
+      ],
+      "value_p0": 0.728697,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "e5"
+    },
+    "49": {
+      "label": "f5",
+      "coord": [
+        4,
+        5
+      ],
+      "value_p0": 0.684466,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": true
+    },
+    "71": {
+      "label": "f7",
+      "coord": [
+        6,
+        5
+      ],
+      "value_p0": 0.684466,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": false,
+      "mirror_of": "f5"
+    },
+    "50": {
+      "label": "g5",
+      "coord": [
+        4,
+        6
+      ],
+      "value_p0": 0.779433,
+      "should_swap": true,
+      "visits": 6000,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": true
+    },
+    "70": {
+      "label": "e7",
+      "coord": [
+        6,
+        4
+      ],
+      "value_p0": 0.779433,
+      "should_swap": true,
+      "visits": 6000,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": false,
+      "mirror_of": "g5"
+    },
+    "51": {
+      "label": "h5",
+      "coord": [
+        4,
+        7
+      ],
+      "value_p0": 0.644597,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        7,
+        6
+      ],
+      "ply2_reply_label": "g8",
+      "is_canonical_rep": true
+    },
+    "69": {
+      "label": "d7",
+      "coord": [
+        6,
+        3
+      ],
+      "value_p0": 0.644597,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        3,
+        4
+      ],
+      "ply2_reply_label": "e4",
+      "is_canonical_rep": false,
+      "mirror_of": "h5"
+    },
+    "52": {
+      "label": "i5",
+      "coord": [
+        4,
+        8
+      ],
+      "value_p0": 0.685456,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "68": {
+      "label": "c7",
+      "coord": [
+        6,
+        2
+      ],
+      "value_p0": 0.685456,
+      "should_swap": true,
+      "visits": 6003,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "i5"
+    },
+    "53": {
+      "label": "j5",
+      "coord": [
+        4,
+        9
+      ],
+      "value_p0": 0.486862,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "67": {
+      "label": "b7",
+      "coord": [
+        6,
+        1
+      ],
+      "value_p0": 0.486862,
+      "should_swap": true,
+      "visits": 6004,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "j5"
+    },
+    "54": {
+      "label": "k5",
+      "coord": [
+        4,
+        10
+      ],
+      "value_p0": 0.148874,
+      "should_swap": true,
+      "visits": 10001,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "66": {
+      "label": "a7",
+      "coord": [
+        6,
+        0
+      ],
+      "value_p0": 0.148874,
+      "should_swap": true,
+      "visits": 10001,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "k5"
+    },
+    "55": {
+      "label": "a6",
+      "coord": [
+        5,
+        0
+      ],
+      "value_p0": 0.056865,
+      "should_swap": true,
+      "visits": 10003,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "65": {
+      "label": "k6",
+      "coord": [
+        5,
+        10
+      ],
+      "value_p0": 0.056865,
+      "should_swap": true,
+      "visits": 10003,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "a6"
+    },
+    "56": {
+      "label": "b6",
+      "coord": [
+        5,
+        1
+      ],
+      "value_p0": 0.580839,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": true
+    },
+    "64": {
+      "label": "j6",
+      "coord": [
+        5,
+        9
+      ],
+      "value_p0": 0.580839,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": false,
+      "mirror_of": "b6"
+    },
+    "57": {
+      "label": "c6",
+      "coord": [
+        5,
+        2
+      ],
+      "value_p0": 0.629177,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "63": {
+      "label": "i6",
+      "coord": [
+        5,
+        8
+      ],
+      "value_p0": 0.629177,
+      "should_swap": true,
+      "visits": 6002,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "c6"
+    },
+    "58": {
+      "label": "d6",
+      "coord": [
+        5,
+        3
+      ],
+      "value_p0": 0.661821,
+      "should_swap": true,
+      "visits": 6001,
+      "ply2_reply": [
+        7,
+        3
+      ],
+      "ply2_reply_label": "d8",
+      "is_canonical_rep": true
+    },
+    "62": {
+      "label": "h6",
+      "coord": [
+        5,
+        7
+      ],
+      "value_p0": 0.661821,
+      "should_swap": true,
+      "visits": 6001,
+      "ply2_reply": [
+        3,
+        7
+      ],
+      "ply2_reply_label": "h4",
+      "is_canonical_rep": false,
+      "mirror_of": "d6"
+    },
+    "59": {
+      "label": "e6",
+      "coord": [
+        5,
+        4
+      ],
+      "value_p0": 0.74758,
+      "should_swap": true,
+      "visits": 6000,
+      "ply2_reply": [
+        8,
+        4
+      ],
+      "ply2_reply_label": "e9",
+      "is_canonical_rep": true
+    },
+    "61": {
+      "label": "g6",
+      "coord": [
+        5,
+        6
+      ],
+      "value_p0": 0.74758,
+      "should_swap": true,
+      "visits": 6000,
+      "ply2_reply": [
+        2,
+        6
+      ],
+      "ply2_reply_label": "g3",
+      "is_canonical_rep": false,
+      "mirror_of": "e6"
+    },
+    "60": {
+      "label": "f6",
+      "coord": [
+        5,
+        5
+      ],
+      "value_p0": 0.759931,
+      "should_swap": true,
+      "visits": 6005,
+      "ply2_reply": [
+        2,
+        6
+      ],
+      "ply2_reply_label": "g3",
+      "is_canonical_rep": true
+    }
+  },
+  "fair_openings": [
+    {
+      "label": "d2",
+      "coord": [
+        1,
+        3
+      ],
+      "value_p0": 0.007446,
+      "abs_value": 0.007446,
+      "should_swap": true,
+      "ply2_reply": [
+        7,
+        6
+      ]
+    },
+    {
+      "label": "h10",
+      "coord": [
+        9,
+        7
+      ],
+      "value_p0": 0.007446,
+      "abs_value": 0.007446,
+      "should_swap": true,
+      "ply2_reply": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "b2",
+      "coord": [
+        1,
+        1
+      ],
+      "value_p0": 0.035053,
+      "abs_value": 0.035053,
+      "should_swap": true,
+      "ply2_reply": [
+        3,
+        7
+      ]
+    },
+    {
+      "label": "j10",
+      "coord": [
+        9,
+        9
+      ],
+      "value_p0": 0.035053,
+      "abs_value": 0.035053,
+      "should_swap": true,
+      "ply2_reply": [
+        7,
+        3
+      ]
+    },
+    {
+      "label": "a6",
+      "coord": [
+        5,
+        0
+      ],
+      "value_p0": 0.056865,
+      "abs_value": 0.056865,
+      "should_swap": true,
+      "ply2_reply": [
+        7,
+        3
+      ]
+    },
+    {
+      "label": "k6",
+      "coord": [
+        5,
+        10
+      ],
+      "value_p0": 0.056865,
+      "abs_value": 0.056865,
+      "should_swap": true,
+      "ply2_reply": [
+        3,
+        7
+      ]
+    },
+    {
+      "label": "a2",
+      "coord": [
+        1,
+        0
+      ],
+      "value_p0": -0.069156,
+      "abs_value": 0.069156,
+      "should_swap": false,
+      "ply2_reply": [
+        3,
+        7
+      ]
+    },
+    {
+      "label": "k10",
+      "coord": [
+        9,
+        10
+      ],
+      "value_p0": -0.069156,
+      "abs_value": 0.069156,
+      "should_swap": false,
+      "ply2_reply": [
+        7,
+        3
+      ]
+    },
+    {
+      "label": "k3",
+      "coord": [
+        2,
+        10
+      ],
+      "value_p0": 0.079818,
+      "abs_value": 0.079818,
+      "should_swap": true,
+      "ply2_reply": [
+        1,
+        9
+      ]
+    },
+    {
+      "label": "a9",
+      "coord": [
+        8,
+        0
+      ],
+      "value_p0": 0.079818,
+      "abs_value": 0.079818,
+      "should_swap": true,
+      "ply2_reply": [
+        9,
+        1
+      ]
+    }
+  ]
+}
