@@ -2,7 +2,7 @@
 
 HEX_JEPAZERO is an AlphaZero-style agent for 11×11 Hex. During training, two auxiliary predictors use recorded moves to predict features of future boards. The predictor at block 5 predicts a spatial feature map two plies ahead. The predictor at block 10 predicts a pooled board representation six plies ahead. During play, the policy and value heads guide Monte Carlo tree search (MCTS) over legal board positions.
 
-Jaden Lam developed the original HexZero agent. Tanuj Joysuree designed and implemented the two JEPA predictors and integrated them into HexZero’s training.
+Chun Yin Lam developed the original HexZero agent. Tanuj Joysuree designed and implemented the two JEPA predictors and integrated them into HexZero’s training.
 
 ## Run a match
 
