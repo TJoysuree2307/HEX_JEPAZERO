@@ -47,6 +47,9 @@ def collect_data(model, args, openings=None):
 
 def split_games(data, count, seed):
     ends = np.unique(data["game_ends"])
+    if not 0 <= count < len(ends):
+        raise ValueError("validation_games must leave at least one game for training")
+    
     held_out = np.random.default_rng(seed).choice(ends, count, replace=False)
     validation = np.isin(data["game_ends"], held_out)
     return np.flatnonzero(~validation), np.flatnonzero(validation)

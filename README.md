@@ -10,10 +10,10 @@ Use Python 3.10 or newer. Install the dependencies in your Python environment, t
 
 ```bash
 python -m pip install -r requirements.txt
-python Hex.py --debug --seed 42
+python Hex.py
 ```
 
-The default matchup is original HexZero as Red and the benchmarked JEPA agent as Blue.
+The local engine runs original HexZero as Red and the benchmarked JEPA agent as Blue in the same process. Red connects top to bottom, Blue connects left to right, and Blue can swap on its first turn.
 
 ## Checkpoints
 
@@ -28,7 +28,7 @@ The JEPA checkpoint was fine-tuned on 256-visit teacher targets. The auxiliary p
 
 ## Train the models
 
-Edit `CONFIG` near the top of [experiments/hexzero_jepa.py](experiments/hexzero_jepa.py), then run the experiment from the repo root.
+Edit `ExperimentConfig` near the top of [experiments/hexzero_jepa.py](experiments/hexzero_jepa.py), then run the experiment from the repo root.
 
 ```bash
 python -m experiments.hexzero_jepa

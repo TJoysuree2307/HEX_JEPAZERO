@@ -4,9 +4,7 @@ from time import perf_counter
 import numpy as np
 
 from agents.HexZero.HexZeroAgent import DEFAULT_SWAP_BOOK, HexZeroAgent, _MCTSTree, board_to_fast_hex
-from src.Board import Board
-from src.Colour import Colour
-from src.Move import Move
+from hex_engine import Board, Colour, Move
 
 
 SIZE = 11
@@ -41,22 +39,22 @@ def play(models, seed, sims, *, collect=False, seconds=None, opening=None,
             agent._tree = RecordingTree(c_puct=1.5, fpu_reduction=0.25)
 
     board = Board(SIZE)
-    opponent_move = None
     records = []
     times = [0.0, 0.0]
+    prefix = opening if isinstance(opening, (tuple, list)) else (opening,)
 
-    for ply in range(SWAP + 1):
-        side = ply % 2
-        colour = Colour(side)
+    while board.winner is None:
+        ply = board.turn - 1
+        colour = board.to_move()
+        side = colour.value
         agent = agents[side]
         if collect:
             agent._tree.visits = ()
 
         start = perf_counter()
-        prefix = opening if isinstance(opening, (tuple, list)) else (opening,)
         forced = prefix[ply] if ply < len(prefix) else None
         move = (Move(*divmod(forced, SIZE)) if forced is not None
-                else agent.make_move(ply + 1, board, opponent_move))
+                else agent.make_move(board.turn, board, board.last_move))
         times[side] += perf_counter() - start
         action = SWAP if move.is_swap() else move.x * SIZE + move.y
 
@@ -78,24 +76,9 @@ def play(models, seed, sims, *, collect=False, seconds=None, opening=None,
                 policy /= policy.sum()
             records.append((state, policy, action, side))
 
-        if move.is_swap():
-            if ply != 1:
-                raise ValueError(f"Illegal swap at ply {ply}")
-            board.swap_opening()
+        board.play(move)
 
-        else:
-            if not (0 <= move.x < SIZE and 0 <= move.y < SIZE):
-                raise ValueError(f"Out-of-bounds move {move}")
-            
-            if board.tiles[move.x][move.y].colour is not None:
-                raise ValueError(f"Occupied move {move}")
-            board.set_tile_colour(move.x, move.y, colour)
-
-            if board.has_ended(colour):
-                return side, records, times
-            
-        opponent_move = move
-    raise RuntimeError("Hex game ended without a winner")
+    return board.winner.value, records, times
 
 
 def opening_options():

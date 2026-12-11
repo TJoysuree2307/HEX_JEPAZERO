@@ -403,10 +403,10 @@ def build_fast_cpu_model(
     model: HexZeroNet,
     board_size: int = 11,
     leaves_per_tree: int = 4,
-    use_jit: bool = True,
+    use_jit: bool = False,
     warmup: bool = True,
 ) -> nn.Module:
-    """Build a channels-last, Conv-BN-fused, JIT-optimized CPU inference module + warmup."""
+    """Build a channels-last, Conv-BN-fused CPU inference module."""
     fast_mod: nn.Module = FastHexZeroInfer(model).eval().to(memory_format=torch.channels_last)
     padded = board_size + 2
     batch_b = max(1, leaves_per_tree)

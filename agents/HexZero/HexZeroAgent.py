@@ -12,18 +12,11 @@ import numpy as np
 import torch
 
 from agents.HexZero.model import HexZeroNet, ModelConfig, build_fast_cpu_model
-from src.AgentBase import AgentBase
-from src.Board import Board
-from src.Colour import Colour
-from src.Move import Move
+from hex_engine import HEX_NEIGHBORS, Board, Colour, Move
 
 _AGENT_DIR = Path(__file__).resolve().parent
 DEFAULT_WEIGHTS = _AGENT_DIR / "hex11_100k.pt"
 DEFAULT_SWAP_BOOK = _AGENT_DIR / "swap_book_11x11.json"
-
-_HEX_DR_DC: tuple[tuple[int, int], ...] = (
-    (-1, 0), (-1, 1), (0, -1), (0, 1), (1, -1), (1, 0),
-)
 
 # Cached board geometry per board size N:
 #(neighbors_tuple, transpose_idx_tuple, v_top, v_bot, v_left, v_right)
@@ -48,7 +41,7 @@ def _get_geometry(
             idx = row_off + c
             transpose_idx[idx] = c * n + r
             nbrs = []
-            for dr, dc in _HEX_DR_DC:
+            for dr, dc in HEX_NEIGHBORS:
                 nr = r + dr
                 nc = c + dc
                 if 0 <= nr < n and 0 <= nc < n:
@@ -519,19 +512,16 @@ def _load_model_from_checkpoint(path: str | Path, device: str = "cpu") -> HexZer
 
 
 def board_to_fast_hex(board: Board, colour_to_move: Colour) -> tuple[_FastHexBoard, bool]:
-    """Convert `src.Board.Board` to Red-first `_FastHexBoard`.
+    """Convert the game board to a Red-first `_FastHexBoard`.
 
-    Handles 2026 `swap_opening()` parity via Hex's exact transpose + colour-swap automorphism.
+    Handles opening-swap parity via Hex's transpose and colour-swap symmetry.
     Returns `(hb, swapped)`; if `swapped` is True, map virtual `(vr, vc)` -> `Move(vc, vr)`.
     """
     n = board.size
     red_stones: list[tuple[int, int]] = []
     blue_stones: list[tuple[int, int]] = []
-    tiles = board.tiles
-    for r in range(n):
-        row = tiles[r]
-        for c in range(n):
-            col = row[c].colour
+    for r, row in enumerate(board.cells):
+        for c, col in enumerate(row):
             if col == Colour.RED:
                 red_stones.append((r, c))
             elif col == Colour.BLUE:
@@ -566,8 +556,8 @@ def board_to_fast_hex(board: Board, colour_to_move: Colour) -> tuple[_FastHexBoa
     return hb, swapped
 
 
-class HexZeroAgent(AgentBase):
-    """Standalone pure-Python HexZero agent (`AgentBase` compliant)."""
+class HexZeroAgent:
+    """HexZero agent for the local game engine."""
 
     def __init__(
         self,
@@ -588,7 +578,7 @@ class HexZeroAgent(AgentBase):
         fast_cpu_infer: bool = True,
         board_size: int = 11,
     ) -> None:
-        super().__init__(colour)
+        self.colour = colour
         if device == "cpu" and shared_model is None:
             torch.set_num_threads(min(4, os.cpu_count() or 4))
 
@@ -663,7 +653,6 @@ class HexZeroAgent(AgentBase):
                     self.model,
                     board_size=board_size,
                     leaves_per_tree=self.leaves_per_tree,
-                    use_jit=True,
                     warmup=True,
                 )
                 cache[key] = fast_mod

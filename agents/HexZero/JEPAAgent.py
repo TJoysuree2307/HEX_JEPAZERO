@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from agents.HexZero.HexZeroAgent import HexZeroAgent
-from src.Colour import Colour
+from hex_engine import Colour
 
 
 _CHECKPOINT_DIR = Path(__file__).resolve().parent
