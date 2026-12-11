@@ -13,6 +13,7 @@ def main():
         Colour.BLUE: JEPAAgent(Colour.BLUE, seed=seed + 1),
     }
 
+
     board = Board()
     while board.winner is None:
         agent = agents[board.to_move()]
